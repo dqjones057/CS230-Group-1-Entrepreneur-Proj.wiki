@@ -1,5 +1,5 @@
-## Company Name
-Mind Solutions
+# Company Name
+
 # Long-Term Vision Statement
 
 # External Opportunities
