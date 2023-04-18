@@ -1,4 +1,4 @@
-# Company Name
+## Company Name
 Mind Solutions
 # Long-Term Vision Statement
 
