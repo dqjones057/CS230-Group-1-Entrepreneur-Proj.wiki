@@ -1,1 +1,1 @@
-Welcome to the CS230-Group-1-Entrepreneur-Proj wiki!
+Welcome to the Mind Solutions Wiki!
