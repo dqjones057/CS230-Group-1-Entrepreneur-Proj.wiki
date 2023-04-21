@@ -33,31 +33,30 @@ Objectives and Key Results (3 years)
 - Develop a fully functional, affordable (or free) app ready by the expected release date
 - Execute marketing strategy
 ### Key Results: 
-Reach 3,000 total users by end of Q1 
+Reach 3,000 total users by the end of Q1 
 ## Year 1, Q2
  - See at least a 20% increase in total users from launch to the end of Q2
-Projects; 
-Incentive-based challenges that reward users for limiting screen time and reaching goals
-Key results
-Add at least 600 more users to the total from Q1
+### Projects: 
+- Incentive-based challenges that reward users for limiting screen time and reaching goals
+### Key results:
+- Add at least 600 more users to the total from Q1
 ## Year 1, Q3 
 - See a positive impact on mental health or productivity in at least 80% of users surveyed
-Projects: 
-Quarterly Feedback Polls - Allow users to rate our performance on a number of key services
-Key Results: 
-At least 80% of users feel our services have facilitated a positive change in their mental health
-At least 80% of users feel our services have helped them be more productive
+### Projects: 
+- Quarterly Feedback Polls - Allow users to rate our performance on a number of key services
+### Key Results: 
+- At least 80% of users feel our services have facilitated a positive change in their mental health
+- At least 80% of users feel our services have helped them be more productive
 ## Year 1, Q4 
 - See at least a 50% increase in active users in comparison to Q2 of the launch year
-Projects: 
-Quarterly Feedback Polls - Use the feedback to improve our services as much as possible
-Newsletter - Inform users of upcoming improvements to the services based on feedback
-Incentive-based challenges that reward users for meeting their screen time and productivity goals
-Sort of like the forest app (gamification) 
-Key Results: 
-Reach at least 1,800 new users from Q2 to Q4
-Avg monthly user increase by at least 8% 
-Retention rate - At least 30% of users are still active 90 days after the initial download
+### Projects: 
+- Quarterly Feedback Polls - Use the feedback to improve our services as much as possible
+- Newsletter - Inform users of upcoming improvements to the services based on feedback
+- Incentive-based challenges that reward users for meeting their screen time and productivity goals. Sort of like the forest app (gamification) 
+### Key Results: 
+- Reach at least 1,800 new users from Q2 to Q4
+- Avg monthly user increase by at least 8% 
+- Retention rate - At least 30% of users are still active 90 days after the initial download
 ## Year 2, Q1 
 - By the end of Q1, see a positive impact on mental health or productivity among at least 85% of users surveyed
 Projects: 
