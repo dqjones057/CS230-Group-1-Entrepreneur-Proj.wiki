@@ -60,7 +60,7 @@ Reach 3,000 total users by the end of Q1
 ## Year 2, Q1 (OKR 5)
 - By the end of Q1, see a positive impact on mental health or productivity among at least 85% of users surveyed
 ### Projects: 
-= Quarterly feedback polls 
+- Quarterly feedback polls 
 ### Key results: 
 - At least 85% of users agree the app has a positive impact on their mental health
 - At least 85% of users agree the app has increased their productivity
