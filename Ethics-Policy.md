@@ -1,13 +1,17 @@
 # Core Items
-**1. Respect Privacy** - Our apps should only collect the minimum required data (Screen time).
+**1. Respect Privacy** - Our apps should only collect the minimum required data necessary to satisfy the purpose of our apps.
 
-**2. Transparency** - Users should have the right to understand how screen time was collected and calculated.
+**2. Transparency** - Users should have the right to understand how user data such as screen time is collected and calculated.
 
-**3.** If a third-party service is in use, notice the user the first time using the app.
+**3.** If a third-party service is in use within our apps, our users must be notified.
 
-**4. Promote Healthy Use of Tech** - The app should provide useful tips when a user exceeds their screen time limit.
+**4. Promote Healthy Use of Tech** - Our apps should be designed to notify users of and prevent harmful engagement with technology.
 
-**5. Prioritize Accessibility** - The app should support multiple input methods to improve accessibility, such as voice assistants.
-
+**5. Prioritize Accessibility** - Our apps should keep accessibility in mind and include multiple ways of interacting with them, for instance, voice-assisted controls.
 # Board
-
+### Sundar Pichai 
+- Sundar is the CEO of Alphabet Inc., Google’s parent company. He earned his Master’s degree in material science at Stanford and an MBA from the Wharton School of the University of Pennsylvania. He joined Google in 2004 and led popular products like Google Chrome and Android. In 2015, he became the successor of Larry Page as the new CEO of Google. He became the CEO of Alphabet Inc.’s CEO in 2019. Pichai has also been a vocal advocate for issues such as privacy and immigration and has taken steps to address concerns over workplace culture and diversity at the company. Pichai has been recognized for his leadership and contributions to the tech industry, receiving numerous awards and honors, including being named one of Time Magazine’s 100 most influential people in the world in 2019. If Pichai could join the board of our company as an experienced tech leader, he could provide valuable insights on product development, strategic planning, and navigating complex regulatory issues.
+### Tim Cook 
+- Cook is the CEO of Apple Inc., He earned an MBA from Duke University's Fuqua School of Business. Cook joined Apple in 1998 as the Senior Vice President for Worldwide Operations, overseeing the company’s supply chain, sales, and service activities. He played a key role in improving Apple’s operational efficiency and profitability and was helpful in the company’s growth in the iPod and iPhone eras. In 2011, Cook became the CEO of Apple. Under Cook's leadership, Apple has continued to innovate and launch new products. Cook has also led the company's efforts to improve its environmental and social impact, including a commitment to using 100% renewable energy and improving labor conditions in its supply chain. Cook has been recognized for his leadership and advocacy on social issues, including LGBTQ rights, immigration reform, and privacy. He has received numerous awards and honors, including being named one of Time Magazine’s 100 most influential people in the world in 2012 and 2018. Joining the Cook will help us with ethical practices and user empowerment.
+### Sheryl Sandberg 
+- Sandberg is the COO of Meta(Facebook). She received her undergraduate degree from Harvard University. She served as Vice President of Global Online Sales and Operations at Google, where she played a key role in expanding the company's advertising business. In 2008, Sandberg joined Facebook as COO, where she has been instrumental in the company's growth and success. She has led efforts to monetize the platform, expand Facebook's user base, and improve the company's operations and culture. She has been an advocate for issues such as women's empowerment and has served on the boards of several non-profit organizations, including the Women for Women International. Sandberg has been recognized for her contributions to the tech industry and women's empowerment, receiving numerous awards and honors, including being named one of Time Magazine’s 100 most influential people in the world in 2013 and 2014. She could bring her expertise in management, marketing, and social media to the board, as well as insights on building ethical and responsible technology.
