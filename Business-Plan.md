@@ -13,7 +13,7 @@ Our idea was inspired by an observation of the negative impacts that spending ti
 # External Opportunities
 ## Spring Rock Ventures
 https://springrockventures.com/ 
-- Spring Rock venture capital invests in early to late-stage, high-growth potential companies in Wellness, Digital health, SAAS, health consumerization, medical devices, infrastructure, and oral health tech-enabled services. Our startup company's objectives are to strengthen people's interactions with their smart gadgets and to give them the power to make decisions that are better for their mental health. In addition, Spring Rock venture partners are previous CEO, doctors, engineers, and vice president in health care backgrounds, and Spring Rock ventures invested in many companies meanwhile investing in Mind Solution, Spring Rock venture will benefit from our acquisition or initial public offering (IPO). Spring Rock special conference could email the managing directors for meetings and headquarters are in Seattle, Washington, Spring Rock model is in the field of oral health, and Spring Rock sees both a need and a potential for additional innovation. To improve oral health and overall health outcomes, there are opportunities in health information software, data and analytics, cost/quality control, next-generation service models, and gadgets. Mind Solutions believes in empowering human minds through technology, recognizing stress before it becomes a mental health issue, and helping people manage screen time.  
+- Spring Rock venture capital invests in early to late-stage, high-growth potential companies in Wellness, Digital Health, SAAS, health consumerization, medical devices, infrastructure, and oral health tech-enabled services. Our startup company's objectives are to strengthen people's interactions with their smart gadgets and to give them the power to make decisions that are better for their mental health. In addition, Spring Rock venture partners are previous CEO, doctors, engineers, and vice president in health care backgrounds, and Spring Rock ventures invested in many companies meanwhile investing in Mind Solution, Spring Rock venture will benefit from our acquisition or initial public offering (IPO). Spring Rock special conference could email the managing directors for meetings and headquarters are in Seattle, Washington, Spring Rock model is in the field of oral health, and Spring Rock sees both a need and a potential for additional innovation. To improve oral health and overall health outcomes, there are opportunities in health information software, data and analytics, cost/quality control, next-generation service models, and gadgets. Mind Solutions believes in empowering human minds through technology, recognizing stress before it becomes a mental health issue, and helping people manage screen time.  
 
 # Teams
 ## Alejandro 
@@ -59,37 +59,38 @@ Reach 3,000 total users by the end of Q1
 - Retention rate - At least 30% of users are still active 90 days after the initial download
 ## Year 2, Q1 
 - By the end of Q1, see a positive impact on mental health or productivity among at least 85% of users surveyed
-Projects: 
-Quarterly feedback polls 
-Key results: 
-At least 85% of users agree the app has a positive impact on their mental health
-At least 85% of users agree the app has increased their productivity
-## Year 2 Q2 
+### Projects: 
+= Quarterly feedback polls 
+### Key results: 
+- At least 85% of users agree the app has a positive impact on their mental health
+- At least 85% of users agree the app has increased their productivity
+## Year 2, Q2 
 - Reach at least 10,000 active users
-Projects: 
-Update incentive-based challenges that motivate users to reach their goals
-Key results: 
-Average monthly users increase by at least 25% from the end of Q4 previous year
-Maintain or exceed previous retention rate - 30% 
+### Projects: 
+- Update incentive-based challenges that motivate users to reach their goals
+### Key results: 
+- Average monthly users increase by at least 25% from the end of Q4 previous year
+- Maintain or exceed previous retention rate - 30% 
 ## Year 3, Q1 
 - Begin the year with at least 90% of users seeing a positive impact on their mental health or productivity
-Projects: 
-Quarterly polls
-Key Results: 
-90% of users agree the app has had a positive impact on their mental health
-90% of users agree the app has had a positive impact on their productivity
+### Projects: 
+- Quarterly polls
+### Key Results: 
+- 90% of users agree the app has had a positive impact on their mental health
+- 90% of users agree the app has had a positive impact on their productivity
 ## Year 3, Q2 
 - Reach at least 20,000 active users
-Projects: Same approach as 10,000 milestone
-Key results: 
-Average monthly users increase by 25% 
-Maintain or exceed previously measured retention rate - 30% 
+### Projects: 
+- Same approach as the 10,000 milestone
+### Key results: 
+- Average monthly users increase by 25% 
+- Maintain or exceed previously measured retention rate - 30% 
 ## Year 3, Q4 
 - Prove that students score higher on average when using Mind Solutions
-Project: 
-Conduct a study
-Key Results: 
-The experimental group has a higher average grade than the control group
+### Project: 
+- Conduct a study
+### Key Results: 
+- The experimental group has a higher average grade than the control group
 
 # Slogan
 - Empowering human minds through technology.
