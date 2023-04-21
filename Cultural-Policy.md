@@ -6,6 +6,9 @@ We love using products and services that make us feel that the people creating s
 **1. Responsiveness**
 
 **2. Mindfulness**
+
 **3. Innovation**
+
 **4. Promoting work-life balance**
+
 **5. Feedback-oriented**
