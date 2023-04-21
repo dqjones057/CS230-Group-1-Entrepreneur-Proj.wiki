@@ -4,6 +4,7 @@ Our company’s core values include innovation, mindfulness, and empowerment. To
 We love using products and services that make us feel that the people creating said products and services genuinely care about not just the user experience while they are using the service, but how users will feel after the fact. What we fear is products and services designed to keep you as engaged as long as possible with no consideration for the long-term mental health impacts of the user.  Promoting mindfulness within our users and we as a company will be key to allowing innovation to thrive in order to create services that will empower our users and employees.
 # Summary of Company Culture
 **1. Responsiveness**
+
 **2. Mindfulness**
 **3. Innovation**
 **4. Promoting work-life balance**
