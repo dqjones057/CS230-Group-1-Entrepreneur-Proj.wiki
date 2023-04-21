@@ -5,7 +5,7 @@ Experiment: This experiment will essentially be a continuation of the experiment
 # For OKR 3:
 Experiment: In the first year, our team would like for a strong majority of our users to be satisfied with our services. To achieve this, MindSolutions wants to positively impact the mental health and/or productivity of at least 80% of users. To determine the effectiveness of our services every quarter, Mind Solutions will seek feedback from our users through polls. This will not only serve as an assessment of our services but also allow us to get to know our users better so that we can tailor our services to help as many people as possible. Questions will include the following: 
 - Mind Solutions has facilitated an improvement in my mental health. 
-- - Options: Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree
+ - Options: Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree
 Mind Solutions has facilitated an improvement in my productivity.
 Options: Strongly Disagree, Disagree, Neutral, Agree, Strongly Agree
 Do you feel that our incentives/challenges motivate you? Are they rewarding? Why?  
