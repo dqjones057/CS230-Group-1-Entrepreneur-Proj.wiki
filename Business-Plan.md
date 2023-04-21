@@ -29,10 +29,10 @@ https://springrockventures.com/
 Objectives and Key Results (3 years) 
 ## Year 1, Q1 
 - Successful launch with growing active user total
-Projects: 
-Develop a fully functional, affordable (or free) app ready by the expected release date
-Execute marketing strategy
-Key Results: 
+### Projects: 
+- Develop a fully functional, affordable (or free) app ready by the expected release date
+- Execute marketing strategy
+### Key Results: 
 Reach 3,000 total users by end of Q1 
 ## Year 1, Q2
  - See at least a 20% increase in total users from launch to the end of Q2
