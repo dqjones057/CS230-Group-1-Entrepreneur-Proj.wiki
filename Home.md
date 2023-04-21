@@ -1,1 +1,1 @@
-Welcome to the Mind Solutions Wiki!
+# Welcome to the Mind Solutions Wiki!
