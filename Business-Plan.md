@@ -27,27 +27,27 @@ Mind Solutions - Specializes in an app that helps you manage screen time on your
 
 # Strategy
 Objectives and Key Results (3 years) 
-## Year 1, Q1 
+## Year 1, Q1 (OKR 1)
 - Successful launch with growing active user total
 ### Projects: 
 - Develop a fully functional, affordable (or free) app ready by the expected release date
 - Execute marketing strategy
 ### Key Results: 
 Reach 3,000 total users by the end of Q1 
-## Year 1, Q2
+## Year 1, Q2 (OKR 2)
  - See at least a 20% increase in total users from launch to the end of Q2
 ### Projects: 
 - Incentive-based challenges that reward users for limiting screen time and reaching goals
 ### Key results:
 - Add at least 600 more users to the total from Q1
-## Year 1, Q3 
+## Year 1, Q3 (OKR 3)
 - See a positive impact on mental health or productivity in at least 80% of users surveyed
 ### Projects: 
 - Quarterly Feedback Polls - Allow users to rate our performance on a number of key services
 ### Key Results: 
 - At least 80% of users feel our services have facilitated a positive change in their mental health
 - At least 80% of users feel our services have helped them be more productive
-## Year 1, Q4 
+## Year 1, Q4 (OKR 4)
 - See at least a 50% increase in active users in comparison to Q2 of the launch year
 ### Projects: 
 - Quarterly Feedback Polls - Use the feedback to improve our services as much as possible
@@ -57,35 +57,35 @@ Reach 3,000 total users by the end of Q1
 - Reach at least 1,800 new users from Q2 to Q4
 - Avg monthly user increase by at least 8% 
 - Retention rate - At least 30% of users are still active 90 days after the initial download
-## Year 2, Q1 
+## Year 2, Q1 (OKR 5)
 - By the end of Q1, see a positive impact on mental health or productivity among at least 85% of users surveyed
 ### Projects: 
 = Quarterly feedback polls 
 ### Key results: 
 - At least 85% of users agree the app has a positive impact on their mental health
 - At least 85% of users agree the app has increased their productivity
-## Year 2, Q2 
+## Year 2, Q2 (OKR 6) 
 - Reach at least 10,000 active users
 ### Projects: 
 - Update incentive-based challenges that motivate users to reach their goals
 ### Key results: 
 - Average monthly users increase by at least 25% from the end of Q4 previous year
 - Maintain or exceed previous retention rate - 30% 
-## Year 3, Q1 
+## Year 3, Q1 (OKR 7) 
 - Begin the year with at least 90% of users seeing a positive impact on their mental health or productivity
 ### Projects: 
 - Quarterly polls
 ### Key Results: 
 - 90% of users agree the app has had a positive impact on their mental health
 - 90% of users agree the app has had a positive impact on their productivity
-## Year 3, Q2 
+## Year 3, Q2 (OKR 8) 
 - Reach at least 20,000 active users
 ### Projects: 
 - Same approach as the 10,000 milestone
 ### Key results: 
 - Average monthly users increase by 25% 
 - Maintain or exceed previously measured retention rate - 30% 
-## Year 3, Q4 
+## Year 3, Q4 (OKR 9) 
 - Prove that students score higher on average when using Mind Solutions
 ### Project: 
 - Conduct a study
