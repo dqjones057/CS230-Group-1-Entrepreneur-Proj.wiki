@@ -12,7 +12,8 @@
 - Do you feel that our services are effectively limiting distractions on your device(s)? 
 - Which answer best describes why you use Mind Solutions: 
 - - Options: Work, School, Work & School, Personal Goals, All of the Above
-- Is there anything you would like our services to improve on? 
+- Is there anything you would like our services to improve on?
+ 
 When the polls are complete, the results will be analyzed so that we can improve the user experience. If 80% of those surveyed agree that MindSolutions has helped improve their mental health or their productivity, we will consider the main objective complete. We will then use the answers to our remaining questions to update challenges and other significant features.
 # For OKR 4:
 **Experiment:** Same experiment as OKR 2 experiment.
