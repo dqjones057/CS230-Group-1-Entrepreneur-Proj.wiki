@@ -12,7 +12,7 @@ Our idea was inspired by an observation of the negative impacts that spending ti
 
 # External Opportunities
 ## Spring Rock Ventures
-https://springrockventures.com/ 
+- https://springrockventures.com/ 
 - Spring Rock venture capital invests in early to late-stage, high-growth potential companies in Wellness, Digital Health, SAAS, health consumerization, medical devices, infrastructure, and oral health tech-enabled services. Our startup company's objectives are to strengthen people's interactions with their smart gadgets and to give them the power to make decisions that are better for their mental health. In addition, Spring Rock venture partners are previous CEO, doctors, engineers, and vice president in health care backgrounds, and Spring Rock ventures invested in many companies meanwhile investing in Mind Solution, Spring Rock venture will benefit from our acquisition or initial public offering (IPO). Spring Rock special conference could email the managing directors for meetings and headquarters are in Seattle, Washington, Spring Rock model is in the field of oral health, and Spring Rock sees both a need and a potential for additional innovation. To improve oral health and overall health outcomes, there are opportunities in health information software, data and analytics, cost/quality control, next-generation service models, and gadgets. Mind Solutions believes in empowering human minds through technology, recognizing stress before it becomes a mental health issue, and helping people manage screen time.  
 
 # Teams
@@ -91,6 +91,10 @@ Reach 3,000 total users by the end of Q1
 - Conduct a study
 ### Key Results: 
 - The experimental group has a higher average grade than the control group
+## Forest Case Study
+- https://uxplanet.org/what-to-learn-from-the-forest-apps-gamification-5d8fe48eb4f4
+- In this examination of the popular productivity app Forest, ita strategy for helping people reach their goals is highlighted. The study explains how the Forest app uses “Gamification” to challenge and motivate its users to not only bring about change in their own lifestyles but also positively impact the world as a byproduct. Users grow virtual trees and earn virtual currency by limiting their screen time. This currency can be used to plant real trees through Forest’s partner, Trees for the Future. 
+We believe that Forest’s method of incentivizing users to not only improve themselves but also the environment is an approach that can be adopted by our service. What differentiates us from Forest and other competitors is that our users will have opportunities to contribute to the cause of mental health organizations while also improving their own lifestyles.
 
 # Slogan
 - Empowering human minds through technology.
