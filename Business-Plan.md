@@ -93,7 +93,7 @@ Reach 3,000 total users by the end of Q1
 - The experimental group has a higher average grade than the control group
 ## Forest Case Study
 - https://uxplanet.org/what-to-learn-from-the-forest-apps-gamification-5d8fe48eb4f4
-- In this examination of the popular productivity app Forest, ita strategy for helping people reach their goals is highlighted. The study explains how the Forest app uses “Gamification” to challenge and motivate its users to not only bring about change in their own lifestyles but also positively impact the world as a byproduct. Users grow virtual trees and earn virtual currency by limiting their screen time. This currency can be used to plant real trees through Forest’s partner, Trees for the Future. 
+- In this examination of the popular productivity app Forest, its strategy for helping people reach their goals is highlighted. The study explains how the Forest app uses “Gamification” to challenge and motivate its users to not only bring about change in their own lifestyles but also positively impact the world as a byproduct. Users grow virtual trees and earn virtual currency by limiting their screen time. This currency can be used to plant real trees through Forest’s partner, Trees for the Future. 
 We believe that Forest’s method of incentivizing users to not only improve themselves but also the environment is an approach that can be adopted by our service. What differentiates us from Forest and other competitors is that our users will have opportunities to contribute to the cause of mental health organizations while also improving their own lifestyles.
 
 # Slogan
