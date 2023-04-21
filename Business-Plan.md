@@ -1,5 +1,5 @@
 # Company Name
-**Mind Solutions** - Company that specializes in an app that helps you manage screen time on your phone, and gives you notifications of when you’re engaging in harmful practices, such as “doom scrolling”. The official name of our app shares the name of our company (Mind Solutions), also known as the Mind Solutions app.
+**Mind Solutions** - Company that specializes in an app that helps you manage screen time on your phone, and gives you notifications of when you’re engaging in harmful practices, such as “doomscrolling”. The official name of our app shares the name of our company (Mind Solutions), also known as the Mind Solutions app.
 
 # Long-Term Vision Statement
 ## Goals
