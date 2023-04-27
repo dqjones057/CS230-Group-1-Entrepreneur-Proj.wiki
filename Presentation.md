@@ -1,1 +1,1 @@
-Insert the link for the video presentation here.
+[Mind Solutions Presentation](https://youtu.be/RaBxr-fZa4M)
